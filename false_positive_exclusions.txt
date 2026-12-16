@@ -4,8 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-BoardGameGeek
 Championat
 Chatujme.cz
 Codolio
@@ -21,10 +19,12 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
 ReverbNation
+RocketTube
 Scribd
 Shelf
 SlideShare
@@ -33,6 +33,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
